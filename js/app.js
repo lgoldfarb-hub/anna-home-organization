@@ -57,7 +57,7 @@ class Component extends DCLogic {
           "The whole project may take several days. You move in carefree, without having to live out of boxes or make rushed decisions about where to put everything. A smarter way to move, saving you time and energy."
         ],
         testi: "Testimonials",
-        igLine: "View my Instagram for more pics and videos of how I do my job.",
+        igLine: "Check out my Instagram for more pics & videos of how I do my job.",
         about: "About me",
         aboutP: [
           "My name is Anna Goldfarb. I was born in Moscow, Russia, and have lived in the USA, Canada, Israel, Brazil, Spain and Portugal.",
