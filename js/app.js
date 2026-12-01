@@ -41,7 +41,7 @@ class Component extends DCLogic {
         o2: "We arrange a first 10 min visit, in order for me to learn:",
         o2list: ["How much stuff you have", "How much storage space is available", "What style of organizers and decor would aesthetically suit your space", "Take measurements", "Clarify our goals and objectives"],
         o2note: "(If you live abroad we can organize it online.)",
-        o3: "We set a date when you can be present at home and I buy organizers if needed.",
+        o3: "We pick a day when you're home, and I shop for organizers if needed.",
         o4: "On the agreed date I get to work. The process happens in four stages: assessment, decluttering, categorizing, reorganizing.",
         o5: "While I work my magic I will be asking questions about your preferences, practices and patterns. You don't need to do anything yourself, but I might need to pick your brain from time to time.",
         o6: "I create a personalized organizing system tailored to your daily habits. Everything is thoughtfully arranged, neatly stored, and labeled, making it easy to find what you need and keep your space organized (and your mind at ease.)",
