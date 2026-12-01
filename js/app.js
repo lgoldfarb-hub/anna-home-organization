@@ -51,7 +51,7 @@ class Component extends DCLogic {
         mIntro: "With a Moving project we have a few more factors to consider. Ideally, it happens the following way:",
         mSteps: [
           "You get in touch and let me know your moving dates.",
-          "Either you or I buy a sufficient amount of boxes and stretch film.",
+          "Either you or I buy enough moving boxes and stretch wrap.",
           { a: "I come over to pack in advance. It's best that all sorting and decluttering (the first three stages) happen at your old place. ", b: "So nothing unnecessary travels into your new life." },
           "The next time we meet is at your new place. I bring the organizers and plan a new layout for your belongings.",
           "The whole project may take several days. You arrive carefree, without having to live out of boxes and make hectic decisions where to put it all. Smartly, saving you time and energy."
