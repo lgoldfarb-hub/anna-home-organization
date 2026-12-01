@@ -53,7 +53,7 @@ class Component extends DCLogic {
           "You get in touch and let me know your moving dates.",
           "Either you or I buy enough moving boxes and stretch wrap.",
           { a: "I come over before your move to help you sort, declutter, categorize, and pack your belongings. Ideally, all the sorting and decluttering happens at your old place. ", b: "So nothing unnecessary travels into your new life." },
-          "The next time we meet is at your new place. I bring the organizers and plan a new layout for your belongings.",
+          "Next, we meet at your new place. I bring the organizers and plan a new layout for your belongings, making the most of your new space.",
           "The whole project may take several days. You arrive carefree, without having to live out of boxes and make hectic decisions where to put it all. Smartly, saving you time and energy."
         ],
         testi: "Testimonials",
