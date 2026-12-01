@@ -44,7 +44,7 @@ class Component extends DCLogic {
         o3: "We set a date when you can be present at home and I buy organizers if needed.",
         o4: "On the agreed date I get to work. The process happens in stages: assessment, decluttering, categorizing, reorganizing.",
         o5: "While I work my magic I will be asking questions about your preferences, practices and patterns. You don't need to do anything yourself, but I might need to pick your brain from time to time.",
-        o6: "We make up a system based on your habits and my professional knowledge. I put everything in place and label all organizers etc.",
+        o6: "I create a personalized organizing system tailored to your daily habits. Everything is thoughtfully arranged, neatly stored, and labeled, making it easy to find what you need and keep your space organized (and your mind at ease.)",
         o7: "I finish with a tour of your new closet or kitchen and leave you with new hacks and recommendations on how to maintain the system from now on. (I bet it'll be way easier than before.)",
         o8: "Everyone is happy. I ask for a testimonial and make a reel.",
         o9: "Voilà.",
